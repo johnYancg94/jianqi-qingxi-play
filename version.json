@@ -1,18 +1,18 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "channel": "public",
-  "build": "4cce7df8164d12",
+  "build": "9e25998c023bb9",
   "files": {
-    "apple-touch-icon.png": "d38f844982920d9cc149da534412a47be20567d43f3b5be9d47e58af3feaf96a",
-    "icon-192.png": "eaca8de2e2991245be9d5d5cc67faee7ba7dd5951a96701e152fbc396c39f695",
-    "icon-512.png": "adb94e6b57929decc3784f8d2bff788907df829f889e218b7c550c90f864afa2",
-    "maskable.png": "adb94e6b57929decc3784f8d2bff788907df829f889e218b7c550c90f864afa2",
-    "manifest.webmanifest": "31474c8fc0456ed6bded4e157ed4282310d349b55e46a8ee8542282162195994",
-    "game.4691b1b1d57813.js": "4691b1b1d578131154d789e70e2f8ce3d0f823d891fb8292abc413fbb188e9fc",
-    "style.7a3b1761b65d7d.css": "7a3b1761b65d7de0d235aee1a25ade6b1061ef0c3e9a23c9146f6a2bef51e1e8",
+    "apple-touch-icon.png": "f133c30c580d5d618f559040b79ff8f527de3b8e7e95bb9bf92a6a141d3c3b48",
+    "icon-192.png": "683510aff6bb5f2bceddf676388690eee0780f806c7504bac0e43202e07ab0e0",
+    "icon-512.png": "09070c5bcc0f5547e0905dddf3ec03a09fbb3f4dc52c68194720e6f24a7b4a9a",
+    "maskable.png": "09070c5bcc0f5547e0905dddf3ec03a09fbb3f4dc52c68194720e6f24a7b4a9a",
+    "manifest.webmanifest": "df8bcc6d144fc532cf7b96483c547676aeb15ca4b00151b9f64207cc77f35c4f",
+    "game.0c8369fae70847.js": "0c8369fae708479f57aa280a0392ac0d3ac88f425e0e43ec0e50046e8c3d388c",
+    "style.b8a0f2ebb0665b.css": "b8a0f2ebb0665b508ceabea7df8a2fa97b5424812aea5a6007c3ffd72a398c1c",
     "three-license.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
-    "index.html": "87c9f456f9dd9ebc0f599029926a7b9fb06b6c64dafc0236aaf1315eae6c5732",
-    "play.html": "87c9f456f9dd9ebc0f599029926a7b9fb06b6c64dafc0236aaf1315eae6c5732",
-    "sw.js": "48b46c45cd27846232f61bc2e6446548c41fdd57a9f0c9dac6e60dadcd748190"
+    "index.html": "c270877a5907fd902fd1af74e2279560e84003aadbe1687685cf61043e71480b",
+    "play.html": "c270877a5907fd902fd1af74e2279560e84003aadbe1687685cf61043e71480b",
+    "sw.js": "e3fadfe3f8c4227395e03273449f74b752289df31227f163b4462b7c489c2822"
   }
 }
