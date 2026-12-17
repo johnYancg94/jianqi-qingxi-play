@@ -2,9 +2,9 @@
 // the last complete game. Another project (including /gm/) owns its cache.
 const root=self.registration.scope;
 const prefix='qingxi:'+root+':';
-const build='338ede59dbf5d2';
+const build='dd4f6682759555';
 const revision=prefix+build;
-const files={"apple-touch-icon.png":"f133c30c580d5d618f559040b79ff8f527de3b8e7e95bb9bf92a6a141d3c3b48","icon-192.png":"683510aff6bb5f2bceddf676388690eee0780f806c7504bac0e43202e07ab0e0","icon-512.png":"09070c5bcc0f5547e0905dddf3ec03a09fbb3f4dc52c68194720e6f24a7b4a9a","maskable.png":"09070c5bcc0f5547e0905dddf3ec03a09fbb3f4dc52c68194720e6f24a7b4a9a","manifest.webmanifest":"df8bcc6d144fc532cf7b96483c547676aeb15ca4b00151b9f64207cc77f35c4f","game.ca46e47166b144.js":"ca46e47166b1442efc99612684acec8b96585566a660330d3b4131f53004f13e","style.f6a381d0dc5a61.css":"f6a381d0dc5a61da69e4bc0e0de76022ff9df36662b0648c8b4fb72df6f1b3b6","three-license.txt":"8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc","index.html":"dfc47a2f9ddcb8e91e02b944a2523170b63b89fda7c93497bfe13d292c672da3","play.html":"dfc47a2f9ddcb8e91e02b944a2523170b63b89fda7c93497bfe13d292c672da3"};
+const files={"apple-touch-icon.png":"f133c30c580d5d618f559040b79ff8f527de3b8e7e95bb9bf92a6a141d3c3b48","icon-192.png":"683510aff6bb5f2bceddf676388690eee0780f806c7504bac0e43202e07ab0e0","icon-512.png":"09070c5bcc0f5547e0905dddf3ec03a09fbb3f4dc52c68194720e6f24a7b4a9a","maskable.png":"09070c5bcc0f5547e0905dddf3ec03a09fbb3f4dc52c68194720e6f24a7b4a9a","manifest.webmanifest":"df8bcc6d144fc532cf7b96483c547676aeb15ca4b00151b9f64207cc77f35c4f","game.e5317f90b8762e.js":"e5317f90b8762e979bec9969e521a5d20efd04979a72f69fcfbd0288b8efeaf9","style.6af72a1d22badf.css":"6af72a1d22badf9f6f0abdf359f966dabc4c3b679473d74ab248292cd7511605","three-license.txt":"8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc","index.html":"4480e5ecff8f6dea2284c90255ea180bdd2fcce99afcd39b8153bea787f43a41","play.html":"4480e5ecff8f6dea2284c90255ea180bdd2fcce99afcd39b8153bea787f43a41"};
 const aliases=['index.html','play.html',...('gm.html' in files?['gm','gm.html']:[])];
 const documents=new Set([root,...aliases.map(name=>new URL(name,root).href)]);
 function canonical(href){
